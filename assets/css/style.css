@@ -11,13 +11,21 @@ html {
 
 body {
     font-size: 16px;
-    background-color: blanchedalmond;
+    background-color: gainsboro;
 }
 
 h1,h2,h3,h4,h5,h6 {
     font-size: inherit;
     font-weight: 400;
     color: dimgrey;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
 }
 
 #nav {
@@ -35,5 +43,55 @@ h1,h2,h3,h4,h5,h6 {
     width: .8rem;
     height: .8rem;
     border-radius: 2rem;
-    background-color: blanchedalmond;
+    background-color: gainsboro;
 }
+
+.main-nav {
+    padding-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    padding: .57rem .28rem .57rem .6rem;
+    border-radius: 5rem;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    font-size: 15px;
+    font-weight: 600;
+    color: darkslategray;
+}
+
+.nav-iconed a {
+    background-color: orangered;
+    padding: .61rem;
+    border-radius: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-iconed a i {
+    color: whitesmoke;
+}
+
+.nav-btn-black {
+    background-color: rgb(53, 51, 51);
+    color: whitesmoke;
+    border-radius: 5rem;
+    padding: .61rem .5rem;
+}
+
