@@ -28,6 +28,10 @@ a {
     text-decoration: none;
 }
 
+.text {
+    font-size: 14px;
+}
+
 #nav {
     width: 100%;
 }
@@ -58,7 +62,7 @@ a {
     align-items: center;
     justify-content: center;
     background-color: white;
-    padding: .57rem .28rem .57rem .6rem;
+    padding: .57rem .38rem .57rem .6rem;
     border-radius: 5rem;
 }
 
@@ -89,9 +93,73 @@ a {
 }
 
 .nav-btn-black {
-    background-color: rgb(53, 51, 51);
+    background-color: black;
     color: whitesmoke;
     border-radius: 5rem;
-    padding: .61rem .5rem;
+    padding: .61rem 1rem;
 }
 
+/* ===== HEADER ===== */
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero_main-header {
+    font-size: 6.5rem;
+    font-weight: bolder;
+    margin-top: 4rem;
+    color: black;
+}
+
+.hero-text {
+    color: gray;
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 1rem;
+}
+
+.hero_btn-container {
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.header_btn-info {
+    font-size: 13px;
+    font-weight: 700;
+    color: green;
+}
+
+.hero-btn {
+    padding: .85rem 1.8rem;
+    border-radius: 5rem;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero_btn-colored {
+    background-color: orangered;
+    color: whitesmoke;
+}
+
+.happy_hour {
+    margin-top: 2rem;
+    width: 8rem;
+    height: 8rem;
+
+    border-radius: 100rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+    background-color: black;
+    color: whitesmoke;
+    font-weight: bold;
+    font-size: 13px;
+}
