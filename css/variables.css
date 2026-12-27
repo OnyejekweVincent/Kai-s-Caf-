@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+
+    /* =================================
+        BRAND COLOURS
+        ================================= */
+
+        --clr-primary: #4B2415;
+        --clr-secondary: #A85C22;
+        --clr-accent: #D8B995;
+
+        /* Background colours */
+        --clr-bg-primary: #F5E6D3;
+        --clr-bg-secondary: #FFF9F2;
+        --clr-bg-dark: #24150F;
+
+        /* Text colours */
+        --clr-text-primary: #24150F;
+        --clr-text-secondary: #694B3B;
+        --clr-text-light: #FFF9F2;
+        --clr-text-muted: #8A7567;
+
+        /* Border colours */
+        --clr-border: #D8C5B0;
+        --clr-border-dark: #6D4936;
+
+        /* Button colours */
+        --clr-btn-primary: #A85C22;
+        --clr-btn-primary-hover: #854416;
+        --clr-btn-secondary: #4B2415;
+        --clr-btn-secondary-hover: #32170E;
+
+        /* Feedback colours */
+        --clr-success: #367A4A;
+        --clr-error: #B33A32;
+        --clr-warning: #B87922;
+
+        /* Overlay */
+        --clr-overlay: rgb(36 21 15 / 55%);
+
+
+    /* =================================
+       FONT FAMILIES
+    ================================= */
+
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Poppins", sans-serif;
+
+    /* =================================
+       FONT SIZES
+    ================================= */
+
+    --fs-xs: 0.75rem;       /* 12px */
+    --fs-sm: 0.8125rem;     /* 13px */
+    --fs-base: 1rem;        /* 16px */
+    --fs-md: 1.125rem;      /* 18px */
+    --fs-lg: 1.25rem;       /* 20px */
+    --fs-xl: 1.5rem;        /* 24px */
+    --fs-2xl: 1.875rem;     /* 30px */
+    --fs-3xl: 2.25rem;      /* 36px */
+    --fs-4xl: 3rem;         /* 48px */
+    --fs-5xl: 3.5rem;       /* 56px */
+
+    /* =================================
+       FONT WEIGHTS
+    ================================= */
+
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* =================================
+       LINE HEIGHTS
+    ================================= */
+
+    --lh-tight: 1.1;
+    --lh-heading: 1.2;
+    --lh-normal: 1.5;
+    --lh-relaxed: 1.7;
+
+    /* =================================
+       LETTER SPACING
+    ================================= */
+
+    --ls-tight: -0.03em;
+    --ls-normal: 0;
+    --ls-wide: 0.04em;
+
+
+    /* Fluid typography */
+
+    --fs-hero: clamp(2.25rem, 5vw, 3.5rem);
+
+    --fs-section: clamp(1.75rem, 3.5vw, 2.25rem);
+
+    --fs-subheading: clamp(1.25rem, 2vw, 1.5rem);
+
+    --fs-product: clamp(1.0625rem, 1.5vw, 1.25rem);
+
+    --fs-body: clamp(0.9375rem, 1.2vw, 1rem);
+
+
+    /* =================================
+       SPACING SCALE
+    ================================= */
+
+    --space-0: 0;
+    --space-1: 0.25rem;     /* 4px */
+    --space-2: 0.5rem;      /* 8px */
+    --space-3: 0.75rem;     /* 12px */
+    --space-4: 1rem;        /* 16px */
+    --space-5: 1.25rem;     /* 20px */
+    --space-6: 1.5rem;      /* 24px */
+    --space-8: 2rem;        /* 32px */
+    --space-10: 2.5rem;     /* 40px */
+    --space-12: 3rem;       /* 48px */
+    --space-16: 4rem;       /* 64px */
+    --space-20: 5rem;       /* 80px */
+    --space-24: 6rem;       /* 96px */
+
+
+    /* =================================
+       GRID GAPS
+    ================================= */
+
+    --gap-xs: var(--space-2);
+    --gap-sm: var(--space-3);
+    --gap-md: var(--space-6);
+    --gap-lg: var(--space-8);
+    --gap-xl: var(--space-12);
+
+    /* =================================
+       SECTION SPACING
+    ================================= */
+
+    --section-padding-block: clamp(3rem, 7vw, 5.5rem);
+
+    --section-padding-inline: clamp(1rem, 5vw, 4rem);
+
+    /* =================================
+       COMPONENT PADDING
+    ================================= */
+
+    --card-padding: clamp(1rem, 2vw, 1.5rem);
+
+    --button-padding-block: 0.75rem;
+
+    --button-padding-inline: 1.5rem;
+
+    --input-padding: 0.875rem 1rem;
+
+    /* =================================
+       CONTAINER WIDTHS
+    ================================= */
+
+    --container-sm: 40rem;      /* 640px */
+    --container-md: 48rem;      /* 768px */
+    --container-lg: 64rem;      /* 1024px */
+    --container-xl: 75rem;      /* 1200px */
+
+    --container-width: min(90%, var(--container-xl));
+
+
+    /* =================================
+       HEADER
+    ================================= */
+
+    --header-height: 5rem;
+
+    /* =================================
+       IMAGE DIMENSIONS
+    ================================= */
+
+    --hero-min-height: 32rem;
+    --hero-mobile-height: 30rem;
+
+    /* =================================
+       BORDER RADIUS
+    ================================= */
+
+    --radius-none: 0;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.25rem;
+    --radius-full: 9999px;
+
+
+
+
+    /* =================================
+       BOX SHADOWS
+    ================================= */
+
+    --shadow-sm: 0 2px 6px rgb(36 21 15 / 8%);
+
+    --shadow-md: 0 4px 12px rgb(36 21 15 / 12%);
+
+    --shadow-lg: 0 10px 25px rgb(36 21 15 / 15%);
+
+    /* =================================
+       BORDER WIDTHS
+    ================================= */
+
+    --border-thin: 1px;
+    --border-medium: 2px;
+
+    /* =================================
+       BORDER STYLES
+    ================================= */
+
+    --border-solid: solid;
+
+
+
+    /* =================================
+       BUTTON DIMENSIONS
+    ================================= */
+
+    --btn-padding-y: 0.75rem;
+    --btn-padding-x: 1.5rem;
+
+    --btn-font-size: 0.9375rem;
+
+    --btn-radius: var(--radius-full);
+
+    --btn-transition: 0.3s ease;
+
+    /* =================================
+       BUTTON STATES
+    ================================= */
+
+    /* Primary */
+    --btn-primary-bg: var(--clr-btn-primary);
+    --btn-primary-text: var(--clr-text-light);
+    --btn-primary-hover: var(--clr-btn-primary-hover);
+
+    /* Secondary */
+    --btn-secondary-bg: var(--clr-btn-secondary);
+    --btn-secondary-text: var(--clr-text-light);
+    --btn-secondary-hover: var(--clr-btn-secondary-hover);
+
+    /* Outline */
+    --btn-outline-bg: transparent;
+    --btn-outline-text: var(--clr-primary);
+    --btn-outline-border: var(--clr-primary);
+    --btn-outline-hover: var(--clr-primary);
+
+    /* Disabled */
+    --btn-disabled-opacity: 0.5;
+
+    /* Focus */
+    --focus-outline: 3px solid var(--clr-secondary);
+    --focus-offset: 3px;
+
+
+
+    /* =================================
+       TRANSITIONS
+    ================================= */
+
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+    --transition-slow: 500ms ease;
+
+    /* =================================
+       TRANSFORM VALUES
+    ================================= */
+
+    --hover-lift: translateY(-3px);
+    --hover-scale: scale(1.03);
+
+    /* =================================
+       Z-INDEX
+    ================================= */
+
+    --z-base: 1;
+    --z-dropdown: 10;
+    --z-sticky: 100;
+    --z-overlay: 200;
+    --z-modal: 300;
+
+}
