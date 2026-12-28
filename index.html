@@ -4,100 +4,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kai's Cafe</title>
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Kai's Café | Every Cup Tells a Story</title>
 
     <!-- FontAwesome Kit -->
     <script src="https://kit.fontawesome.com/ed9692bd0e.js" crossorigin="anonymous"></script>
 
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/reset.css">  
+    <link rel="stylesheet" href="css/variables.css">  
+    <link rel="stylesheet" href="css/component.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
 </head>
 
 <body>
-    <!-- THE NAV -->
-    <nav id="nav">
-        <!-- Sub Nav Section -->
-        <div class="top-nav">
-            <div class="circles circle-1"></div>
-            <div class="circles circle-2"></div>
-            <div class="circles circle-3"></div>
-        </div>
-
-        <!-- Main Nav -->
-        <div class="main-nav">
-            <div class="nav-container nav-rounded">
-                <ul class="nav-menu">
-                    <li class="nav-list nav-iconed">
-                        <a href="#" class="nav-link">
-                            <i class="fa-solid fa-mug-hot"></i>
-                        </a>
-                    </li>
-
-                    <li class="nav-list">
-                        <a href="#" class="nav-link">
-                            Menu
-                        </a>
-                    </li>
-
-                    <li class="nav-list">
-                        <a href="#" class="nav-link">
-                            Specials
-                        </a>
-                    </li>
-
-                    <li class="nav-list">
-                        <a href="#" class="nav-link">
-                            Find Us
-                        </a>
-                    </li>
-
-                    <li class="nav-list">
-                        <a href="#" class="nav-link nav-btn nav-btn-black">
-                            Book a Table
-                        </a>
-                    </li>
-                </ul>
+    <header>
+        <nav class="navbar">
+            <!-- Logo and navigation -->
+            <div class="container">
+                <div class="navbar_container">
+                    <!-- LOGO -->
+                    <a href="index.html" class="logo flex">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M184 48C170.7 48 160 58.7 160 72C160 110.9 183.4 131.4 199.1 145.1L200.2 146.1C216.5 160.4 224 167.9 224 184C224 197.3 234.7 208 248 208C261.3 208 272 197.3 272 184C272 145.1 248.6 124.6 232.9 110.9L231.8 109.9C215.5 95.7 208 88.1 208 72C208 58.7 197.3 48 184 48zM128 256C110.3 256 96 270.3 96 288L96 480C96 533 139 576 192 576L384 576C425.8 576 461.4 549.3 474.5 512L480 512C550.7 512 608 454.7 608 384C608 313.3 550.7 256 480 256L128 256zM480 448L480 320C515.3 320 544 348.7 544 384C544 419.3 515.3 448 480 448zM320 72C320 58.7 309.3 48 296 48C282.7 48 272 58.7 272 72C272 110.9 295.4 131.4 311.1 145.1L312.2 146.1C328.5 160.4 336 167.9 336 184C336 197.3 346.7 208 360 208C373.3 208 384 197.3 384 184C384 145.1 360.6 124.6 344.9 110.9L343.8 109.9C327.5 95.7 320 88.1 320 72z"/></svg>
+                        <span>Kai's Café</span>
+                    </a>
+        
+                    <!-- Navigation links -->
+                    <ul class="nav-links">
+                        <li><a class="nav-link" href="index.html">Home</a></li>
+                        <li><a class="nav-link" href="menu.html">Menu</a></li>
+                        <li><a class="nav-link" href="about.html">Our Story</a></li>
+                        <li><a class="nav-link" href="about.html">Location</a></li>
+                        <li><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
 
-    <!-- THE HEADER -->
-    <header id="header">
-        <h1 class="hero_main-header">
-            Kai's Café Food & Drinks
-        </h1>
+        <section id="Hero" class="hero">
+            <!-- Hero section -->
+            <div class="hero_container">
+                <div class="container">
+                    <div class="hero-content">
+                        <small>Welcome to Kai's Café</small>
+                        <h1>Where Every Cup Tells a Story</h1>
+                        <p>
+                            Experience the rich aroma, exceptional taste and comforting warmth of freshly brewed coffee. At Kai's Café, every cup is thoughtfully prepared to make your moments more memorable.
+                        </p>
 
-        <p class="hero-text text">
-            Fresh coffee, warm croissants, and the best pancake in town.
-        </p>
-
-        <div class="hero_btn-container">
-            <a href="#" class="header_btn-info">We are open now!</a>
-            <a href="#" class="hero-btn hero_btn-colored">Order now</a>
-        </div>
-
-        <!-- Happy Hour -->
-        <div class="happy_hour">
-            <p class="desc">
-                Happy hour 
-            </p>
-            <p class="desc">
-                3 to 5
-            </p>
-        </div>
+                        <div class="btn-container">
+                            <a href="menu.html" class="hero-button btn btn-order">Order Now</a>
+                            <a href="menu.html" class="hero-button btn btn-primary">Explore Our Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </header>
 
-    <!-- THE MAIN -->
-    <main id="main">
-
-        <!-- OUR STORY SECTION -->
-        <section id="our-story">
-
+    <main>
+        <section id="features">
+            <!-- Coffee features -->
+            <div class="features-container">
+                <div class="container">
+                    <div class="features">
+                        <div class="feature">
+                            <img src="assets/images/feat-01.jpg" alt="Coffee Beans" class="feature-image">
+                            <h3>Espresso</h3>
+                            <p>Bold, rich and full of character. The perfect choice for those who appreciate a strong coffee experience.</p>
+                        </div>
+                        <div class="feature">
+                            <img src="assets/images/feat-02.jpg" alt="Cozy Ambiance" class="feature-image">
+                            <h3>Latte</h3>
+                            <p>Smooth espresso blended with steamed milk for a comforting and delightful experience.</p>
+                        </div>
+                        <div class="feature">
+                            <img src="assets/images/feat-04.jpg" alt="Organic Options" class="feature-image">
+                            <h3>Cold Brew</h3>
+                            <p>Refreshing, chilled coffee with a smooth flavour for a refreshing break.</p>
+                        </div>
+                        <div class="feature">
+                            <img src="assets/images/feat-03.jpg" alt="Cappuccino" class="feature-image">
+                            <h3>Cappuccino</h3>
+                            <p>A beautiful balance of espresso, steamed milk and creamy foam.</p>
+                        </div>
+                    </div>
+                </div>
         </section>
 
-        <!--  -->
+        <section id="about">
+            <!-- Why choose us -->
+        </section>
+
+        <section id="menu">
+            <!-- Popular products -->
+        </section>
+
+        <section id="testimonials">
+            <!-- Customer reviews -->
+        </section>
+
+        <section id="highlights">
+            <!-- Business highlights -->
+        </section>
+
     </main>
 
-    
+    <footer id="footer">
+        <!-- Footer content -->
+        <div class="footer-container">
+
+        </div>
+    </footer>
 </body>
 </html>
